@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Navs Bootstrap 5</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <div class="container py-4">
+
+        <h1 class="text-dark text-center mb-4">
+            Ejemplos de Navs Bootstrap 5
+        </h1>
+
+        <!-- NAV BÁSICO -->
+
+        <h2 class="text-dark mb-3">1. Nav básico</h2>
+
+        <nav class="nav mb-4">
+            <a class="nav-link active" href="#">Inicio</a>
+            <a class="nav-link" href="#">Productos</a>
+            <a class="nav-link" href="#">Servicios</a>
+            <a class="nav-link" href="#">Contacto</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV CENTRADO -->
+
+        <h2 class="text-dark mb-3">2. Nav centrado</h2>
+
+        <nav class="nav justify-content-center border rounded bg-white mb-4">
+            <a class="nav-link active" href="#">Inicio</a>
+            <a class="nav-link" href="#">Galería</a>
+            <a class="nav-link" href="#">Noticias</a>
+            <a class="nav-link" href="#">Ayuda</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV A LA DERECHA -->
+
+        <h2 class="text-dark mb-3">3. Nav alineado a la derecha</h2>
+
+        <nav class="nav justify-content-end border rounded bg-white mb-4">
+            <a class="nav-link" href="#">Perfil</a>
+            <a class="nav-link" href="#">Ajustes</a>
+            <a class="nav-link" href="#">Salir</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV TABS -->
+
+        <h2 class="text-dark mb-3">4. Nav con pestañas (Tabs)</h2>
+
+        <nav class="nav nav-tabs mb-4">
+            <a class="nav-link active" href="#">Descripción</a>
+            <a class="nav-link" href="#">Características</a>
+            <a class="nav-link" href="#">Opiniones</a>
+            <a class="nav-link disabled" href="#">No disponible</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV PILLS -->
+
+        <h2 class="text-dark mb-3">5. Nav tipo píldoras (Pills)</h2>
+
+        <nav class="nav nav-pills mb-4">
+            <a class="nav-link active" href="#">Todos</a>
+            <a class="nav-link" href="#">Pendientes</a>
+            <a class="nav-link" href="#">En proceso</a>
+            <a class="nav-link" href="#">Completados</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV FILL -->
+
+        <h2 class="text-dark mb-3">6. Nav con distribución flexible (Fill)</h2>
+
+        <nav class="nav nav-pills nav-fill mb-4">
+            <a class="nav-link active" href="#">Inicio</a>
+            <a class="nav-link" href="#">Área personal</a>
+            <a class="nav-link" href="#">Mis cursos</a>
+            <a class="nav-link" href="#">Mensajes</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV JUSTIFIED -->
+
+        <h2 class="text-dark mb-3">7. Nav justificado (Justified)</h2>
+
+        <nav class="nav nav-tabs nav-justified mb-4">
+            <a class="nav-link active" href="#">Opción 1</a>
+            <a class="nav-link" href="#">Opción 2</a>
+            <a class="nav-link" href="#">Opción 3</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV VERTICAL -->
+
+        <h2 class="text-dark mb-3">8. Nav vertical</h2>
+
+        <nav class="nav flex-column border rounded bg-white p-2 mb-4"
+             style="max-width: 260px;">
+            <a class="nav-link active" href="#">Panel principal</a>
+            <a class="nav-link" href="#">Mi cuenta</a>
+            <a class="nav-link" href="#">Documentos</a>
+            <a class="nav-link" href="#">Configuración</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV CON COLORES -->
+
+        <h2 class="text-dark mb-3">9. Nav con diferentes colores</h2>
+
+        <nav class="nav nav-pills bg-dark p-2 rounded mb-4">
+            <a class="nav-link active" href="#">Principal</a>
+            <a class="nav-link text-white" href="#">Proyectos</a>
+            <a class="nav-link text-white" href="#">Equipo</a>
+            <a class="nav-link text-white" href="#">Contacto</a>
+        </nav>
+
+        <hr class="my-4">
+
+        <!-- NAV CON PESTAÑAS INTERACTIVAS -->
+
+        <h2 class="text-dark mb-3">10. Nav con pestañas interactivas</h2>
+
+        <ul class="nav nav-tabs" id="ejemploTabs" role="tablist">
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active"
+                    data-bs-toggle="tab"
+                    data-bs-target="#inicio"
+                    type="button"
+                    role="tab">
+                    Inicio
+                </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#perfil"
+                    type="button"
+                    role="tab">
+                    Perfil
+                </button>
+            </li>
+
+            <li class="nav-item" role="presentation">
+                <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#contacto"
+                    type="button"
+                    role="tab">
+                    Contacto
+                </button>
+            </li>
+
+        </ul>
+
+        <div class="tab-content border border-top-0 bg-white p-3 mb-4">
+
+            <div class="tab-pane fade show active" id="inicio" role="tabpanel">
+                <h3 class="h5">Pestaña de inicio</h3>
+                <p>Este es el contenido de la primera pestaña.</p>
+            </div>
+
+            <div class="tab-pane fade" id="perfil" role="tabpanel">
+                <h3 class="h5">Pestaña de perfil</h3>
+                <p>Aquí se mostraría la información del perfil.</p>
+            </div>
+
+            <div class="tab-pane fade" id="contacto" role="tabpanel">
+                <h3 class="h5">Pestaña de contacto</h3>
+                <p>Aquí se podrían mostrar los datos de contacto.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript de Bootstrap para las pestañas interactivas -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
